@@ -1,0 +1,2 @@
+# An env file whose name ends in .local holds a secret.
+.env*.local
